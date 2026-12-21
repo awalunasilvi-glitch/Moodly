@@ -1,0 +1,744 @@
+
+.history-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #51434a;
+}
+
+.history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.history-label {
+  color: #b4778e;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.history-heading h1 {
+  margin: 10px 0 8px;
+  color: #89566c;
+  font-size: 27px;
+}
+
+.history-heading p {
+  margin: 0;
+  color: #907d86;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.history-total {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  border: 1px solid #f2e2e8;
+  border-radius: 15px;
+  background-color: #fff6e9;
+}
+
+.history-total > span {
+  font-size: 27px;
+}
+
+.history-total div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.history-total strong {
+  color: #89566c;
+  font-size: 22px;
+}
+
+.history-total small {
+  color: #907d86;
+  font-size: 11px;
+}
+
+/* MINI CALENDAR */
+
+.history-calendar {
+  max-width: 480px;
+  margin-bottom: 28px;
+  padding: 18px;
+  border: 1px solid #f2e2e8;
+  border-radius: 18px;
+  background: #fff6e9;
+  box-shadow: 0 5px 15px rgba(120, 70, 90, 0.06);
+}
+
+.history-calendar-heading {
+  margin-bottom: 14px;
+}
+
+.history-calendar-heading h3 {
+  margin: 0 0 5px;
+  color: #89566c;
+  font-size: 15px;
+}
+
+.history-calendar-heading p {
+  margin: 0;
+  color: #907d86;
+  font-size: 12px;
+}
+
+.calendar-box {
+  padding: 14px;
+  border: 1px solid #f0dce4;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.calendar-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.calendar-navigation h4 {
+  margin: 0;
+  color: #89566c;
+  font-size: 14px;
+}
+
+.calendar-nav-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 9px;
+  background: #fce8ec;
+  color: #89566c;
+  font-size: 23px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.calendar-nav-button:hover {
+  background: #f5d2de;
+  transform: scale(1.05);
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.calendar-weekday {
+  padding: 5px 0 9px;
+  color: #a17f8e;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.calendar-empty-day {
+  aspect-ratio: 1;
+}
+
+.calendar-day {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  width: 100%;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #66515b;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.calendar-day:hover {
+  background: #fff0f4;
+  transform: scale(1.05);
+}
+
+.calendar-day.has-journal {
+  background: #fce8ec;
+  color: #89566c;
+  font-weight: 600;
+}
+
+.calendar-day.has-menstruation {
+  background: #c94f7c;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* TANGGAL MEMILIKI JURNAL DAN MENSTRUASI */
+
+.calendar-day.has-journal.has-menstruation {
+  background: linear-gradient(
+    135deg,
+    #fce8ec 0%,
+    #fce8ec 50%,
+    #c94f7c 50%,
+    #c94f7c 100%
+  );
+  color: #89566c;
+  font-weight: 700;
+}
+
+.calendar-day.is-selected {
+  border-color: #89566c;
+  box-shadow: 0 0 0 2px rgba(137, 86, 108, 0.12);
+}
+
+.calendar-day-dot {
+  position: absolute;
+  bottom: 3px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.calendar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #f3e7eb;
+}
+
+.calendar-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-color {
+  width: 11px;
+  height: 11px;
+  border-radius: 4px;
+}
+
+.legend-menstruation {
+  background: #c94f7c;
+}
+
+.legend-journal {
+  background: #fce8ec;
+  border: 1px solid #f1cbd8;
+}
+
+.calendar-legend small {
+  color: #806773;
+  font-size: 10px;
+}
+
+.calendar-selected-info {
+  margin: 12px 0;
+  color: #806773;
+  font-size: 12px;
+}
+
+.calendar-selected-info strong {
+  color: #89566c;
+}
+
+.history-reset-button {
+  display: block;
+  width: 100%;
+  margin-top: 13px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #b96e89;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.history-reset-button:hover {
+  background: #a65d78;
+  transform: translateY(-2px);
+}
+
+/* INFORMASI MENSTRUASI YANG DIPILIH */
+
+.selected-period-card {
+  margin-top: 16px;
+  padding: 17px;
+  border: 1px solid #f0d4df;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(137, 86, 108, 0.05);
+  animation: periodInfoAppear 0.25s ease;
+}
+
+.selected-period-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f3e5e9;
+}
+
+.selected-period-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #fce8ec;
+  font-size: 22px;
+}
+
+.selected-period-label {
+  color: #b4778e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.selected-period-heading h3 {
+  margin: 4px 0 0;
+  color: #89566c;
+  font-size: 15px;
+}
+
+.selected-period-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding-top: 14px;
+}
+
+.selected-period-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.selected-period-details span {
+  color: #a08d95;
+  font-size: 10px;
+}
+
+.selected-period-details strong {
+  color: #89566c;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.selected-period-details .selected-period-note {
+  grid-column: 1 / -1;
+  padding-top: 12px;
+  border-top: 1px solid #f3e5e9;
+}
+
+.selected-period-note p {
+  margin: 0;
+  color: #806773;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+@keyframes periodInfoAppear {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* KARTU JURNAL */
+
+.history-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.history-card {
+  padding: 22px;
+  border: 1px solid rgba(180, 130, 150, 0.15);
+  border-radius: 18px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.history-card:hover {
+  transform: translateY(-7px);
+  box-shadow:
+    0 12px 25px rgba(120, 70, 90, 0.13),
+    0 4px 8px rgba(120, 70, 90, 0.05);
+}
+
+.history-pink {
+  background-color: #fce8ec;
+}
+
+.history-lavender {
+  background-color: #e8eaf8;
+}
+
+.history-green {
+  background-color: #e5f1e8;
+}
+
+.history-cream {
+  background-color: #fff6e9;
+}
+
+.history-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.history-mood {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.history-emoji {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.65);
+  font-size: 26px;
+}
+
+.history-mood h3 {
+  margin: 0 0 5px;
+  color: #89566c;
+  font-size: 15px;
+}
+
+.history-date {
+  color: #806773;
+  font-size: 11px;
+}
+
+.history-time {
+  color: #806773;
+  font-size: 11px;
+}
+
+.history-divider {
+  height: 1px;
+  margin: 17px 0;
+  background-color: rgba(137, 86, 108, 0.15);
+}
+
+.history-note {
+  margin: 0;
+  color: #66515b;
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+/* EMPTY STATE */
+
+.history-empty {
+  padding: 55px 20px;
+  border: 1px dashed #e7c5d1;
+  border-radius: 20px;
+  background-color: #fff8fa;
+  text-align: center;
+}
+
+.history-empty > span {
+  font-size: 45px;
+}
+
+.history-empty h3 {
+  margin: 15px 0 8px;
+  color: #89566c;
+}
+
+.history-empty p {
+  max-width: 350px;
+  margin: 0 auto;
+  color: #907d86;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.history-empty .history-reset-button {
+  max-width: 240px;
+}
+
+/* DETAIL TANGGAL TERPILIH */
+
+.history-selected-details {
+  margin-top: 16px;
+  padding: 18px;
+  border: 1px solid #f2dce4;
+  border-radius: 15px;
+  background: #ffffff;
+  animation: historyDetailAppear 0.25s ease;
+}
+
+.history-selected-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.history-selected-label {
+  color: #b4778e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.history-selected-heading h3 {
+  margin: 5px 0 0;
+  color: #89566c;
+  font-size: 16px;
+}
+
+.history-selected-icon {
+  font-size: 24px;
+}
+
+.history-period-detail {
+  padding: 14px;
+  border-radius: 12px;
+  background: #fce8ec;
+}
+
+.history-period-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #a63e67;
+  font-size: 13px;
+}
+
+.history-period-status span {
+  font-size: 20px;
+}
+
+.history-period-information {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.history-period-information div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.history-period-information small,
+.history-period-note small {
+  color: #987581;
+  font-size: 11px;
+}
+
+.history-period-information strong {
+  color: #89566c;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.history-period-note {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #edcbd7;
+}
+
+.history-period-note p {
+  margin: 6px 0 0;
+  color: #806773;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.history-no-period {
+  margin: 0;
+  padding: 13px;
+  border-radius: 11px;
+  background: #fff6e9;
+  color: #907d86;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.history-selected-journal {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 13px;
+  padding: 11px;
+  border-radius: 11px;
+  background: #fff6e9;
+}
+
+.history-selected-journal span {
+  font-size: 18px;
+}
+
+.history-selected-journal p {
+  margin: 0;
+  color: #806773;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+@keyframes historyDetailAppear {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 550px) {
+  .history-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .history-heading h1 {
+    font-size: 23px;
+  }
+
+  .history-calendar {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .calendar-box {
+    padding: 10px;
+  }
+
+  .calendar-grid {
+    gap: 3px;
+  }
+
+  .calendar-day {
+    border-radius: 8px;
+    font-size: 11px;
+  }
+
+  .history-card {
+    padding: 18px;
+  }
+
+  .history-card-top {
+    align-items: flex-start;
+  }
+
+  .selected-period-details {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .selected-period-details .selected-period-note {
+    grid-column: auto;
+  }
+
+  .history-selected-details {
+    padding: 14px;
+  }
+
+  .history-period-information {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* PREDIKSI MENSTRUASI */
+
+.calendar-day.has-prediction {
+  background: #f9dce8;
+  color: #a64f73;
+  border: 2px dashed #d98ba9;
+  font-weight: 700;
+}
+
+.calendar-day.has-menstruation.has-prediction {
+  background: #c94f7c;
+  color: #ffffff;
+  border: 2px solid #d98ba9;
+}
+
+.legend-prediction {
+  background: #f9dce8;
+  border: 2px dashed #d98ba9;
+}
+
+.history-prediction-detail {
+  padding: 14px;
+  border: 1px dashed #d98ba9;
+  border-radius: 12px;
+  background: #fff3f7;
+}
+
+.history-prediction-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #a64f73;
+  font-size: 13px;
+}
+
+.history-prediction-status span {
+  font-size: 20px;
+}
+
+.history-prediction-detail p {
+  margin: 12px 0 6px;
+  color: #89566c;
+  font-size: 12px;
+}
+
+.history-prediction-detail small {
+  color: #987581;
+  font-size: 11px;
+  line-height: 1.6;
+}

@@ -1,0 +1,662 @@
+
+/* ==============================
+   GENERAL
+============================== */
+
+.app {
+  min-height: 100vh;
+  color: #51434a;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ==============================
+   MOODLY MAIN LAYOUT
+============================== */
+
+.moodly-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #fffaf8;
+}
+
+/* ==============================
+   SIDEBAR
+============================== */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  width: 255px;
+  height: 100vh;
+  padding: 28px 18px 20px;
+  background-color: #fff6f3;
+  border-right: 1px solid #f2e4e6;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+
+.sidebar.sidebar-open {
+  transform: translateX(0);
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8px;
+  margin-bottom: 42px;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #9b536d;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.brand-icon {
+  font-size: 27px;
+}
+
+.sidebar-close {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #89566c;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.sidebar-caption {
+  margin: 0 0 14px 10px;
+  color: #ad929d;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.3px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  border-radius: 13px;
+  color: #806773;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.sidebar-link:hover {
+  background-color: #fce8ec;
+  color: #9b536d;
+}
+
+.sidebar-link.active {
+  background-color: #fce8ec;
+  color: #a65373;
+  font-weight: bold;
+}
+
+.sidebar-icon {
+  width: 22px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* ==============================
+   SIDEBAR BOTTOM
+============================== */
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.profile-link {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 10px;
+  border: 1px solid #f1e1e5;
+  border-radius: 14px;
+  background-color: white;
+  color: #806773;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.profile-link:hover,
+.profile-link.active {
+  border-color: #e7b9c8;
+  background-color: #fce8ec;
+}
+
+.profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+  background-color: #fce8ec;
+  font-size: 21px;
+}
+
+.profile-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-text strong {
+  color: #89566c;
+  font-size: 13px;
+}
+
+.profile-text span {
+  color: #a18a94;
+  font-size: 11px;
+}
+
+.profile-arrow {
+  font-size: 23px;
+}
+
+.sidebar-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px;
+  margin-top: 18px;
+  border-radius: 12px;
+  background-color: #e5f1e8;
+  color: #718d78;
+}
+
+.sidebar-note span {
+  font-size: 19px;
+}
+
+.sidebar-note p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ==============================
+   SIDEBAR OVERLAY
+============================== */
+
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: block;
+  background-color: rgba(65, 45, 55, 0.35);
+}
+
+/* ==============================
+   MAIN AREA AND TOPBAR
+============================== */
+
+.main-area {
+  flex: 1;
+  min-width: 0;
+  margin-left: 0;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-height: 78px;
+  padding: 12px 35px;
+  border-bottom: 1px solid #f2e7e9;
+  background-color: rgba(255, 250, 248, 0.95);
+  backdrop-filter: blur(12px);
+}
+
+.menu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #f0dfe5;
+  border-radius: 12px;
+  background-color: white;
+  color: #9b536d;
+  font-size: 21px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-toggle:hover {
+  background-color: #fce8ec;
+}
+
+.topbar-greeting {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.topbar-greeting span:first-child {
+  color: #704e5d;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.topbar-greeting span:last-child {
+  color: #a18a94;
+  font-size: 12px;
+}
+
+.topbar-decoration {
+  margin-left: auto;
+  color: #d58ca5;
+  font-size: 27px;
+}
+
+.page-content {
+  width: 100%;
+  min-height: calc(100vh - 78px);
+  padding: 35px;
+}
+
+/* ==============================
+   PLACEHOLDER PAGES
+============================== */
+
+.placeholder-page {
+  max-width: 950px;
+  margin: 0 auto;
+  color: #51434a;
+}
+
+.placeholder-page h1 {
+  color: #89566c;
+}
+
+.placeholder-page > p {
+  color: #907d86;
+  line-height: 1.6;
+}
+
+.page-emoji {
+  font-size: 42px;
+}
+
+.placeholder-card {
+  padding: 25px;
+  margin-top: 25px;
+  border: 1px solid #f2e2e8;
+  border-radius: 20px;
+  background-color: #fce8ec;
+}
+
+.placeholder-card h3 {
+  margin-top: 0;
+  color: #89566c;
+}
+
+.placeholder-card p {
+  margin-bottom: 0;
+  color: #806773;
+}
+
+/* ==============================
+   OLD JOURNAL STYLING
+============================== */
+
+.header {
+  padding: 24px;
+  text-align: center;
+  background-color: #fce8ec;
+}
+
+.header h1 {
+  margin: 0;
+  color: #9b536d;
+  font-size: 30px;
+}
+
+.header p {
+  margin: 8px 0 0;
+  color: #806773;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 35px auto;
+}
+
+.welcome {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.welcome h2 {
+  color: #89566c;
+}
+
+.welcome p {
+  color: #887780;
+}
+
+.journal-form,
+.history {
+  padding: 25px;
+  margin-bottom: 25px;
+  background-color: white;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(120, 70, 90, 0.08);
+}
+
+.journal-form h3,
+.history h3 {
+  margin-top: 0;
+  color: #89566c;
+}
+
+.mood-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0 25px;
+}
+
+.mood-item {
+  flex: 1;
+  min-width: 90px;
+  padding: 15px 8px;
+  border: 2px solid #f4e2e8;
+  border-radius: 14px;
+  background-color: #fff8fa;
+  color: #66515b;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.mood-item span {
+  font-size: 30px;
+}
+
+.mood-item p {
+  margin: 8px 0 0;
+}
+
+.mood-item:hover,
+.mood-item.active {
+  border-color: #d88ba6;
+  background-color: #fce8ec;
+}
+
+.journal-form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.journal-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ead8df;
+  border-radius: 12px;
+  font: inherit;
+  resize: vertical;
+  outline: none;
+}
+
+.journal-form textarea:focus {
+  border-color: #c47b96;
+}
+
+.save-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  background-color: #b96e89;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.save-button:hover {
+  background-color: #a45c77;
+}
+
+.empty-message {
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #fff8fa;
+  color: #907d86;
+  text-align: center;
+}
+
+.footer {
+  padding: 20px;
+  color: #907d86;
+  text-align: center;
+}
+
+.journal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.journal-card {
+  padding: 18px;
+  border: 1px solid #f2e2e8;
+  border-radius: 14px;
+  background-color: #fff8fa;
+}
+
+.journal-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.journal-card-header h4 {
+  margin: 0;
+  color: #89566c;
+}
+
+.journal-card-header span {
+  color: #907d86;
+  font-size: 13px;
+}
+
+.journal-card p {
+  margin-bottom: 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-button,
+.delete-button,
+.cancel-button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.edit-button {
+  background-color: #e8eaf8;
+  color: #68658e;
+}
+
+.edit-button:hover {
+  background-color: #d9dcf0;
+}
+
+.delete-button {
+  background-color: #fbe5e5;
+  color: #b45151;
+}
+
+.delete-button:hover {
+  background-color: #f5d2d2;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.form-actions .save-button {
+  flex: 1;
+}
+
+.cancel-button {
+  margin-top: 15px;
+  background-color: #f2e8ec;
+  color: #806773;
+}
+
+.cancel-button:hover {
+  background-color: #ead9e0;
+}
+
+/* ==============================
+   3D FLOATING CARD EFFECT
+============================== */
+
+:where(
+  [class*="card"],
+  [class*="Card"],
+  .journal-form,
+  .history,
+  .placeholder-card
+) {
+  transform: translateY(0);
+  box-shadow: 0 4px 14px rgba(120, 70, 90, 0.07);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+  will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :where(
+    [class*="card"],
+    [class*="Card"],
+    .journal-form,
+    .history,
+    .placeholder-card
+  ):hover {
+    transform: translateY(-7px);
+    box-shadow:
+      0 12px 25px rgba(120, 70, 90, 0.13),
+      0 4px 8px rgba(120, 70, 90, 0.05);
+  }
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 768px) {
+  .sidebar-close {
+    display: block;
+  }
+
+  .topbar {
+    min-height: 70px;
+    padding: 10px 17px;
+  }
+
+  .page-content {
+    padding: 25px 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 20px 12px;
+  }
+
+  .container {
+    width: 92%;
+    margin: 25px auto;
+  }
+
+  .journal-form,
+  .history {
+    padding: 18px;
+  }
+
+  .welcome h2 {
+    font-size: 21px;
+  }
+
+  .mood-item {
+    min-width: 75px;
+  }
+
+  .topbar-greeting span:first-child {
+    font-size: 13px;
+  }
+
+  .topbar-greeting span:last-child {
+    font-size: 10px;
+  }
+
+  .topbar-decoration {
+    font-size: 23px;
+  }
+}
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  :where(
+    [class*="card"],
+    [class*="Card"],
+    .journal-form,
+    .history,
+    .placeholder-card
+  ) {
+    transition: none;
+  }
+}
