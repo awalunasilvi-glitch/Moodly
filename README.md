@@ -2,7 +2,7 @@
 
 ## Deskripsi
 
-Moodly merupakan aplikasi jurnal suasana hati berbasis website yang membantu pengguna mencatat, mengenali, dan memahami perasaan sehari-hari. Aplikasi ini menyediakan fitur pencatatan jurnal harian, riwayat jurnal, analisis suasana hati, serta pelacakan siklus menstruasi. Moodly dirancang dengan tampilan sederhana dan kombinasi warna pastel untuk memberikan pengalaman penggunaan yang nyaman.
+Moodly merupakan aplikasi jurnal suasana hati berbasis website yang membantu pengguna mencatat perasaan sehari-hari, melihat perkembangan suasana hati, serta memantau siklus menstruasi.
 
 ## Tech Stack
 - React – membangun tampilan dan komponen website.
