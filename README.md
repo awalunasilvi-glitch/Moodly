@@ -32,7 +32,7 @@ Moodly merupakan aplikasi jurnal suasana hati berbasis website yang membantu pen
 
 Link project Moodly:
 
-https://moodly.webnesst.workers.dev/
+(https://moodly.webnesst.workers.dev)
 
 Repository GitHub:
 
