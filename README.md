@@ -1,4 +1,4 @@
-# Moodly — Jurnal Suasana Hati 🌷
+# Moodly — Jurnal Suasana Hati
 
 ## Deskripsi
 
@@ -41,6 +41,8 @@ https://github.com/awalunasilvi-glitch/Moodly
 ## Demo Live Web App
 
 Aplikasi Moodly dapat diakses secara langsung melalui link berikut:
+
+https://youtu.be/YMzXe2KE9u4?is=drfEp528LOEQ-6_e
 
 
 **Penulis:** [Awaluna Khilma Silvia](https://buktikarya.id/contributors/awaluna-khilma-silvia)  
