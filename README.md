@@ -32,7 +32,7 @@ Moodly merupakan aplikasi jurnal suasana hati berbasis website yang membantu pen
 
 Link project Moodly:
 
-(https://moodly.webnesst.workers.dev)
+https://moodly.webnesst.workers.dev
 
 Repository GitHub:
 
@@ -42,7 +42,7 @@ https://github.com/awalunasilvi-glitch/Moodly
 
 Aplikasi Moodly dapat diakses secara langsung melalui link berikut:
 
-https://youtu.be/YMzXe2KE9u4?is=drfEp528LOEQ-6_e
+https://youtu.be/JzFvhe5ANmE?is=T54m-uMjx3zdf3VK
 
 
 **Penulis:** [Awaluna Khilma Silvia](https://buktikarya.id/contributors/awaluna-khilma-silvia)  
